@@ -1,0 +1,399 @@
+:root {
+  font-family: "Times New Roman", Georgia, serif;
+  color: #000;
+  background-color: #fff;
+}
+
+:host,
+:root {
+  --fa-style-family-classic: "Font Awesome 6 Free";
+  --fa-font-solid: normal 900 1em/1 "Font Awesome 6 Free";
+  --fa-font-regular: normal 400 1em/1 "Font Awesome 6 Free";
+  --fa-style-family-brands: "Font Awesome 6 Brands";
+  --fa-font-brands: normal 400 1em/1 "Font Awesome 6 Brands";
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #34a9bb;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.top-bar {
+  background: #2aa7b8;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 4vw;
+  gap: 1rem;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+.brand span {
+  display: block;
+}
+
+.brand span + span {
+  margin-top: 0.3rem;
+}
+
+.search {
+  display: flex;
+  flex: 1;
+  max-width: 420px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid #fff;
+}
+
+.search input {
+  flex: 1;
+  border: none;
+  padding: 0.6rem 1rem;
+  font-size: 1.3rem;
+  font-family: inherit;
+  font-weight: 700;
+  color: #000;
+}
+
+.search button {
+  border: none;
+  background: #fff url("search-icon.svg") center/26px 26px no-repeat;
+  width: 52px;
+  padding: 0;
+  cursor: pointer;
+  font-size: 1.3rem;
+  color: transparent;
+}
+
+.search input::placeholder {
+  color: #000;
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: 1rem;
+}
+
+.icon-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  background: #fff;
+  border: 2px solid #d9eef2;
+  color: #000;
+  font-size: 1.8rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.icon-box.cart-icon {
+  background: #fff url("cart-icon.svg") center/38px 38px no-repeat;
+  color: transparent;
+}
+
+.icon-box.user-icon {
+  background: transparent url("user-icon.svg") center/48px 48px no-repeat;
+  box-shadow: none;
+  border: none;
+  width: 60px;
+  height: 60px;
+}
+
+.login {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.login-text {
+  display: flex;
+  flex-direction: column;
+  font-weight: 700;
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.main-nav {
+  background: #000;
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  padding: 1rem 4vw;
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #fff;
+  letter-spacing: 0.05em;
+}
+
+.main-nav a {
+  color: #fff;
+  text-shadow: 1px 1px 0 #c8c3b5;
+}
+
+.main-nav a.active {
+  text-decoration: underline;
+}
+
+main {
+  padding: 0 0 4rem;
+  background: #fff;
+}
+
+.hero-only img {
+  width: 100%;
+  display: block;
+  height: auto;
+}
+
+.intro {
+  max-width: 760px;
+  margin: 3rem auto;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  font-weight: 700;
+  text-align: center;
+  padding: 0 1.5rem;
+}
+
+.cosmology {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  padding: 0 4vw;
+}
+
+.cosmo-media img {
+  width: min(420px, 90vw);
+  border: 5px solid #fff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.cosmo-copy {
+  max-width: 520px;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  font-weight: 700;
+}
+
+.cosmo-copy h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.pill-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(300px, 360px));
+  justify-content: center;
+  column-gap: 6rem;
+  row-gap: 3.5rem;
+  padding: 4rem 6vw;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 220px;
+  height: 65px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 1.3rem;
+  text-transform: none;
+  letter-spacing: 0.03em;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.grid_submenu {
+  text-align: center;
+}
+
+.grid_submenu .pill {
+  border-radius: 73%;
+  padding: 0.7rem 1.5rem;
+  width: clamp(180px, 16vw, 220px);
+  border: none;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.grid_submenu .home_button {
+  background: #28b92eed;
+}
+
+.grid_submenu .Events_button_button {
+  background: #33a9c5;
+}
+
+.grid_submenu .Museum_button {
+  background: #b73ecf;
+}
+
+.grid_submenu .Exhibition_button {
+  background: #4639ce;
+}
+
+.grid_submenu .Explore_button {
+  background: #28b92eed;
+}
+
+.grid_submenu .Visit_Us_button {
+  background: #33a9c5;
+}
+
+.color-white1 {
+  color: #ffffff;
+}
+
+.pill::before {
+  content: none;
+}
+
+.pill span {
+  position: static;
+}
+
+.pill.green {
+  background: linear-gradient(180deg, #5fe041 0%, #2da523 100%);
+}
+
+.pill.blue {
+  background: linear-gradient(180deg, #43c2d1 0%, #1f93a3 100%);
+}
+
+.pill.purple {
+  background: linear-gradient(180deg, #c95ae4 0%, #8c20a6 100%);
+}
+
+.pill.indigo {
+  background: linear-gradient(180deg, #5343f0 0%, #2b239b 100%);
+}
+
+.footer-combo {
+  background: #34a9bb;
+}
+
+.follow-pay {
+  background: #34a9bb;
+  display: flex;
+  justify-content: space-around;
+  padding: 3rem 4vw;
+  flex-wrap: wrap;
+  color: #000;
+  font-weight: 700;
+  border-bottom: 6px solid #000;
+}
+
+.follow-pay h3 {
+  font-size: 2.4rem;
+  margin-bottom: 1.5rem;
+}
+
+.icons {
+  display: flex;
+  gap: 1.2rem;
+}
+
+.icons a {
+  display: inline-flex;
+}
+
+.icons img {
+  height: 55px;
+  width: auto;
+}
+
+.pay .icons {
+  background: #1a1a1a;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+}
+
+.pay .icons img {
+  height: 40px;
+  width: auto;
+}
+
+.bottom-bar {
+  background: #34a9bb;
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem 4vw;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+@media (max-width: 900px) {
+  .top-bar {
+    flex-direction: column;
+  }
+
+  .search {
+    max-width: none;
+    width: 100%;
+  }
+
+  .actions {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .main-nav {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .cosmo-copy {
+    text-align: center;
+  }
+
+  .pill-links {
+    grid-template-columns: minmax(200px, 260px);
+    row-gap: 2rem;
+  }
+
+  .pill {
+    width: 240px;
+    height: 70px;
+    font-size: 1.3rem;
+  }
+
+  .follow-pay {
+    text-align: center;
+  }
+
+  .bottom-bar {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+}
